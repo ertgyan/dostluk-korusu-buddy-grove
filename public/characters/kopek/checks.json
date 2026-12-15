@@ -1,0 +1,26 @@
+{
+  "id": "kopek",
+  "name": {
+    "tr": "Köpek",
+    "en": "Dog"
+  },
+  "main": false,
+  "sizeMm": [
+    77.35,
+    80.0,
+    57.23
+  ],
+  "model": "/characters/kopek/model.glb",
+  "poster": "/characters/kopek/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kopek-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kopek-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kopek-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}

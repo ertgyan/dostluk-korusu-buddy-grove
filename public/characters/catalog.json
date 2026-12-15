@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "atesbocegi",
+    "name": {
+      "tr": "Ateşböceği",
+      "en": "Firefly"
+    },
+    "main": true,
+    "sizeMm": [
+      68.95,
+      68.95,
+      80.0
+    ],
+    "model": "/characters/atesbocegi/model.glb",
+    "poster": "/characters/atesbocegi/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/atesbocegi-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/atesbocegi-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/atesbocegi-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "fistik",
+    "name": {
+      "tr": "Fıstık",
+      "en": "Nutty"
+    },
+    "main": true,
+    "sizeMm": [
+      79.96,
+      79.96,
+      80.0
+    ],
+    "model": "/characters/fistik/model.glb",
+    "poster": "/characters/fistik/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/fistik-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/fistik-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/fistik-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 31998
+    }
+  },
+  {
+    "id": "kaplumbaga",
+    "name": {
+      "tr": "Kaplumbağa Dede",
+      "en": "Grandpa Turtle"
+    },
+    "main": true,
+    "sizeMm": [
+      80.0,
+      80.0,
+      31.65
+    ],
+    "model": "/characters/kaplumbaga/model.glb",
+    "poster": "/characters/kaplumbaga/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kaplumbaga-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kaplumbaga-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kaplumbaga-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "kurbaga",
+    "name": {
+      "tr": "Kurbağa",
+      "en": "Frog"
+    },
+    "main": true,
+    "sizeMm": [
+      80.0,
+      80.0,
+      56.05
+    ],
+    "model": "/characters/kurbaga/model.glb",
+    "poster": "/characters/kurbaga/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kurbaga-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kurbaga-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kurbaga-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "porsuk",
+    "name": {
+      "tr": "Porsuk",
+      "en": "Badger"
+    },
+    "main": true,
+    "sizeMm": [
+      80.0,
+      80.0,
+      44.25
+    ],
+    "model": "/characters/porsuk/model.glb",
+    "poster": "/characters/porsuk/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/porsuk-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/porsuk-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/porsuk-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "ahtapot",
+    "name": {
+      "tr": "Ahtapot",
+      "en": "Octopus"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      60.17
+    ],
+    "model": "/characters/ahtapot/model.glb",
+    "poster": "/characters/ahtapot/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/ahtapot-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/ahtapot-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/ahtapot-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 31998
+    }
+  },
+  {
+    "id": "alparslan",
+    "name": {
+      "tr": "Alparslan",
+      "en": "Alparslan"
+    },
+    "main": false,
+    "sizeMm": [
+      66.86,
+      66.87,
+      80.0
+    ],
+    "model": "/characters/alparslan/model.glb",
+    "poster": "/characters/alparslan/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/alparslan-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/alparslan-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/alparslan-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "anne-balina",
+    "name": {
+      "tr": "Anne Balina",
+      "en": "Mother Whale"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      37.22
+    ],
+    "model": "/characters/anne-balina/model.glb",
+    "poster": "/characters/anne-balina/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-balina-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-balina-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-balina-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "anne-dinozor",
+    "name": {
+      "tr": "Anne Dinozor",
+      "en": "Mother Dinosaur"
+    },
+    "main": false,
+    "sizeMm": [
+      76.46,
+      79.48,
+      80.0
+    ],
+    "model": "/characters/anne-dinozor/model.glb",
+    "poster": "/characters/anne-dinozor/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-dinozor-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-dinozor-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-dinozor-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "anne-ordek",
+    "name": {
+      "tr": "Anne Ördek",
+      "en": "Mother Duck"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      66.48
+    ],
+    "model": "/characters/anne-ordek/model.glb",
+    "poster": "/characters/anne-ordek/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-ordek-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-ordek-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-ordek-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "anne-sincap",
+    "name": {
+      "tr": "Anne Sincap",
+      "en": "Mommy Squirrel"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      79.94
+    ],
+    "model": "/characters/anne-sincap/model.glb",
+    "poster": "/characters/anne-sincap/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-sincap-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-sincap-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-sincap-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 31998
+    }
+  },
+  {
+    "id": "at",
+    "name": {
+      "tr": "At",
+      "en": "Horse"
+    },
+    "main": false,
+    "sizeMm": [
+      75.3,
+      80.0,
+      65.8
+    ],
+    "model": "/characters/at/model.glb",
+    "poster": "/characters/at/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/at-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/at-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/at-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "balik",
+    "name": {
+      "tr": "Balık",
+      "en": "Fish"
+    },
+    "main": false,
+    "sizeMm": [
+      76.04,
+      80.0,
+      41.54
+    ],
+    "model": "/characters/balik/model.glb",
+    "poster": "/characters/balik/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/balik-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/balik-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/balik-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "deniz-yildizi",
+    "name": {
+      "tr": "Deniz Yıldızı",
+      "en": "Starfish"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      14.15
+    ],
+    "model": "/characters/deniz-yildizi/model.glb",
+    "poster": "/characters/deniz-yildizi/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/deniz-yildizi-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/deniz-yildizi-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/deniz-yildizi-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "fil",
+    "name": {
+      "tr": "Fil",
+      "en": "Elephant"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      59.48
+    ],
+    "model": "/characters/fil/model.glb",
+    "poster": "/characters/fil/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/fil-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/fil-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/fil-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "horoz",
+    "name": {
+      "tr": "Horoz",
+      "en": "Rooster"
+    },
+    "main": false,
+    "sizeMm": [
+      73.62,
+      73.61,
+      80.0
+    ],
+    "model": "/characters/horoz/model.glb",
+    "poster": "/characters/horoz/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/horoz-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/horoz-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/horoz-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "inek",
+    "name": {
+      "tr": "İnek",
+      "en": "Cow"
+    },
+    "main": false,
+    "sizeMm": [
+      78.21,
+      80.0,
+      56.53
+    ],
+    "model": "/characters/inek/model.glb",
+    "poster": "/characters/inek/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/inek-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/inek-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/inek-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "kopek",
+    "name": {
+      "tr": "Köpek",
+      "en": "Dog"
+    },
+    "main": false,
+    "sizeMm": [
+      77.35,
+      80.0,
+      57.23
+    ],
+    "model": "/characters/kopek/model.glb",
+    "poster": "/characters/kopek/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kopek-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kopek-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kopek-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "koyun",
+    "name": {
+      "tr": "Koyun",
+      "en": "Sheep"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      63.47
+    ],
+    "model": "/characters/koyun/model.glb",
+    "poster": "/characters/koyun/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/koyun-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/koyun-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/koyun-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "kuzu",
+    "name": {
+      "tr": "Kuzu",
+      "en": "Lamb"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      72.91
+    ],
+    "model": "/characters/kuzu/model.glb",
+    "poster": "/characters/kuzu/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kuzu-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kuzu-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kuzu-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "leylek",
+    "name": {
+      "tr": "Leylek",
+      "en": "Stork"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      36.63
+    ],
+    "model": "/characters/leylek/model.glb",
+    "poster": "/characters/leylek/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "leylek-dede",
+    "name": {
+      "tr": "Leylek Dede",
+      "en": "Grandpa Stork"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      36.63
+    ],
+    "model": "/characters/leylek-dede/model.glb",
+    "poster": "/characters/leylek-dede/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-dede-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-dede-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-dede-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "marti",
+    "name": {
+      "tr": "Martı",
+      "en": "Seagull"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      76.93,
+      18.5
+    ],
+    "model": "/characters/marti/model.glb",
+    "poster": "/characters/marti/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/marti-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/marti-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/marti-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 31998
+    }
+  },
+  {
+    "id": "maymun",
+    "name": {
+      "tr": "Maymun",
+      "en": "Monkey"
+    },
+    "main": false,
+    "sizeMm": [
+      47.16,
+      47.16,
+      80.0
+    ],
+    "model": "/characters/maymun/model.glb",
+    "poster": "/characters/maymun/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/maymun-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/maymun-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/maymun-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "minik-dinozor",
+    "name": {
+      "tr": "Minik Dinozor",
+      "en": "Little Dinosaur"
+    },
+    "main": false,
+    "sizeMm": [
+      78.12,
+      80.0,
+      65.65
+    ],
+    "model": "/characters/minik-dinozor/model.glb",
+    "poster": "/characters/minik-dinozor/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-dinozor-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-dinozor-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-dinozor-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "minik-sincap",
+    "name": {
+      "tr": "Minik Sincap",
+      "en": "Pip"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      79.94
+    ],
+    "model": "/characters/minik-sincap/model.glb",
+    "poster": "/characters/minik-sincap/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-sincap-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-sincap-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-sincap-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "ordek",
+    "name": {
+      "tr": "Ördek",
+      "en": "Duck"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      56.75
+    ],
+    "model": "/characters/ordek/model.glb",
+    "poster": "/characters/ordek/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/ordek-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/ordek-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/ordek-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "pofuduk-ayicik",
+    "name": {
+      "tr": "Pofuduk Ayıcık",
+      "en": "Teddy Bear"
+    },
+    "main": false,
+    "sizeMm": [
+      61.32,
+      61.32,
+      80.0
+    ],
+    "model": "/characters/pofuduk-ayicik/model.glb",
+    "poster": "/characters/pofuduk-ayicik/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/pofuduk-ayicik-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/pofuduk-ayicik-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/pofuduk-ayicik-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "tavuk",
+    "name": {
+      "tr": "Tavuk",
+      "en": "Hen"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      79.49
+    ],
+    "model": "/characters/tavuk/model.glb",
+    "poster": "/characters/tavuk/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/tavuk-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/tavuk-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/tavuk-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yavru-balina",
+    "name": {
+      "tr": "Yavru Balina",
+      "en": "Baby Whale"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      37.22
+    ],
+    "model": "/characters/yavru-balina/model.glb",
+    "poster": "/characters/yavru-balina/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-balina-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-balina-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-balina-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yavru-ordek-1",
+    "name": {
+      "tr": "Yavru Ördek 1",
+      "en": "Duckling 1"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      77.71
+    ],
+    "model": "/characters/yavru-ordek-1/model.glb",
+    "poster": "/characters/yavru-ordek-1/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-1-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-1-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-1-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yavru-ordek-2",
+    "name": {
+      "tr": "Yavru Ördek 2",
+      "en": "Duckling 2"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      77.71
+    ],
+    "model": "/characters/yavru-ordek-2/model.glb",
+    "poster": "/characters/yavru-ordek-2/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-2-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-2-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-2-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yavru-ordek-3",
+    "name": {
+      "tr": "Yavru Ördek 3",
+      "en": "Duckling 3"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      77.71
+    ],
+    "model": "/characters/yavru-ordek-3/model.glb",
+    "poster": "/characters/yavru-ordek-3/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-3-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-3-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-3-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yavru-ordek-4",
+    "name": {
+      "tr": "Yavru Ördek 4",
+      "en": "Duckling 4"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      77.71
+    ],
+    "model": "/characters/yavru-ordek-4/model.glb",
+    "poster": "/characters/yavru-ordek-4/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-4-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-4-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-4-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yavru-ordek-5",
+    "name": {
+      "tr": "Yavru Ördek 5",
+      "en": "Duckling 5"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      77.71
+    ],
+    "model": "/characters/yavru-ordek-5/model.glb",
+    "poster": "/characters/yavru-ordek-5/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-5-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-5-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yavru-ordek-5-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yengec",
+    "name": {
+      "tr": "Yengeç",
+      "en": "Crab"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      80.0,
+      32.56
+    ],
+    "model": "/characters/yengec/model.glb",
+    "poster": "/characters/yengec/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yengec-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yengec-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yengec-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "yildizcik",
+    "name": {
+      "tr": "Yıldızcık",
+      "en": "Little Star"
+    },
+    "main": false,
+    "sizeMm": [
+      80.0,
+      78.91,
+      79.17
+    ],
+    "model": "/characters/yildizcik/model.glb",
+    "poster": "/characters/yildizcik/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yildizcik-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yildizcik-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/yildizcik-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "zebra",
+    "name": {
+      "tr": "Zebra",
+      "en": "Zebra"
+    },
+    "main": false,
+    "sizeMm": [
+      75.03,
+      80.0,
+      52.68
+    ],
+    "model": "/characters/zebra/model.glb",
+    "poster": "/characters/zebra/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zebra-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zebra-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zebra-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "zeynep",
+    "name": {
+      "tr": "Zeynep",
+      "en": "Zeynep"
+    },
+    "main": false,
+    "sizeMm": [
+      57.14,
+      57.14,
+      80.0
+    ],
+    "model": "/characters/zeynep/model.glb",
+    "poster": "/characters/zeynep/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zeynep-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zeynep-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zeynep-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  },
+  {
+    "id": "zurafa",
+    "name": {
+      "tr": "Zürafa",
+      "en": "Giraffe"
+    },
+    "main": false,
+    "sizeMm": [
+      46.28,
+      48.59,
+      80.0
+    ],
+    "model": "/characters/zurafa/model.glb",
+    "poster": "/characters/zurafa/poster.jpg",
+    "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zurafa-80mm.stl",
+    "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zurafa-80mm.3mf",
+    "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zurafa-80mm.zip",
+    "checks": {
+      "nonManifoldEdges": 0,
+      "degenerateFaces": 0,
+      "connectedParts": 1,
+      "positiveVolume": true,
+      "physicalPrintTested": false,
+      "triangles": 32000
+    }
+  }
+]

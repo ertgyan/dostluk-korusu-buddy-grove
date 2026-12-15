@@ -1,0 +1,13 @@
+Ahtapot / Octopus
+Dostluk Korusu · Buddy Grove
+
+Boyut: 80.0 x 80.0 x 60.18 mm (X/Y/Z). En büyük ölçü 80 mm.
+STL birimi: milimetre. 3MF birimi dosyada milimetre olarak tanımlıdır.
+
+Dosyalar: print-80mm.stl, print-80mm.3mf, print-project.blend.
+3MF model dosyasıdır; belirli bir yazıcı için G-code veya doğrulanmış dilimleyici profili içermez.
+FDM başlangıç önerisi: PLA, 0.4 mm nozul, 0.16-0.20 mm katman, 3 duvar, %15-20 dolgu.
+Kaide baskı tablasına gelecek şekilde yerleştirin. Çene, kanat ve kolların altını dilimleyicide kontrol edin; gerekirse organik/ağaç destek kullanın.
+Kaide ve bağlantı çubukları baskı sürümünde modele sabittir.
+Kapalı yüzey, tek parça ve pozitif hacim kontrolleri yazılımla tamamlandı. Fiziksel baskı ve yazıcıya özgü dilimleme testi yapılmadı.
+Webdeki renkli model görünüm referansıdır; STL ve 3MF tek malzemeli baskı geometrisidir.

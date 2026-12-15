@@ -1,0 +1,26 @@
+{
+  "id": "leylek-dede",
+  "name": {
+    "tr": "Leylek Dede",
+    "en": "Grandpa Stork"
+  },
+  "main": false,
+  "sizeMm": [
+    80.0,
+    80.0,
+    36.63
+  ],
+  "model": "/characters/leylek-dede/model.glb",
+  "poster": "/characters/leylek-dede/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-dede-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-dede-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/leylek-dede-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}

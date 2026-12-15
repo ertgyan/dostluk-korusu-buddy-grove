@@ -1,0 +1,26 @@
+{
+  "id": "minik-dinozor",
+  "name": {
+    "tr": "Minik Dinozor",
+    "en": "Little Dinosaur"
+  },
+  "main": false,
+  "sizeMm": [
+    78.12,
+    80.0,
+    65.65
+  ],
+  "model": "/characters/minik-dinozor/model.glb",
+  "poster": "/characters/minik-dinozor/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-dinozor-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-dinozor-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/minik-dinozor-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}

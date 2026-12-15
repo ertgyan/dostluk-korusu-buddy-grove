@@ -1,0 +1,26 @@
+{
+  "id": "anne-sincap",
+  "name": {
+    "tr": "Anne Sincap",
+    "en": "Mommy Squirrel"
+  },
+  "main": false,
+  "sizeMm": [
+    80.0,
+    80.0,
+    79.94
+  ],
+  "model": "/characters/anne-sincap/model.glb",
+  "poster": "/characters/anne-sincap/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-sincap-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-sincap-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/anne-sincap-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 31998
+  }
+}

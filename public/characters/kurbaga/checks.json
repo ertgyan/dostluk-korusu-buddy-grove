@@ -1,0 +1,26 @@
+{
+  "id": "kurbaga",
+  "name": {
+    "tr": "Kurbağa",
+    "en": "Frog"
+  },
+  "main": true,
+  "sizeMm": [
+    80.0,
+    80.0,
+    56.05
+  ],
+  "model": "/characters/kurbaga/model.glb",
+  "poster": "/characters/kurbaga/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kurbaga-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kurbaga-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/kurbaga-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}

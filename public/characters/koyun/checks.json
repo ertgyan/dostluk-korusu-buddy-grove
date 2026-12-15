@@ -1,0 +1,26 @@
+{
+  "id": "koyun",
+  "name": {
+    "tr": "Koyun",
+    "en": "Sheep"
+  },
+  "main": false,
+  "sizeMm": [
+    80.0,
+    80.0,
+    63.47
+  ],
+  "model": "/characters/koyun/model.glb",
+  "poster": "/characters/koyun/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/koyun-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/koyun-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/koyun-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}

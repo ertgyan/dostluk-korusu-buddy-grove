@@ -1,0 +1,26 @@
+{
+  "id": "zebra",
+  "name": {
+    "tr": "Zebra",
+    "en": "Zebra"
+  },
+  "main": false,
+  "sizeMm": [
+    75.03,
+    80.0,
+    52.68
+  ],
+  "model": "/characters/zebra/model.glb",
+  "poster": "/characters/zebra/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zebra-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zebra-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/zebra-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}

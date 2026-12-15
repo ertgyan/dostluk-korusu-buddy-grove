@@ -1,0 +1,26 @@
+{
+  "id": "atesbocegi",
+  "name": {
+    "tr": "Ateşböceği",
+    "en": "Firefly"
+  },
+  "main": true,
+  "sizeMm": [
+    68.95,
+    68.95,
+    80.0
+  ],
+  "model": "/characters/atesbocegi/model.glb",
+  "poster": "/characters/atesbocegi/poster.jpg",
+  "stl": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/atesbocegi-80mm.stl",
+  "threeMf": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/atesbocegi-80mm.3mf",
+  "project": "https://github.com/ertgyan/dostluk-korusu-buddy-grove/releases/download/figurler-v1/atesbocegi-80mm.zip",
+  "checks": {
+    "nonManifoldEdges": 0,
+    "degenerateFaces": 0,
+    "connectedParts": 1,
+    "positiveVolume": true,
+    "physicalPrintTested": false,
+    "triangles": 32000
+  }
+}
