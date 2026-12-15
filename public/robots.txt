@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
 Sitemap: https://dostluk-korusu-buddy-grove.onrender.com/sitemap.xml

@@ -1,0 +1,16 @@
+{
+  "name": "channel-website-manager",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node admin/server.mjs",
+    "build": "node cms/build.mjs"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.4.0",
+    "linkedom": "^0.18.12"
+  }
+}
