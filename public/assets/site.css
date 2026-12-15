@@ -7,3 +7,13 @@
 /* Readable content and topic discovery */
 .card-copy>p{font-size:1rem}.card-copy .eyebrow{font-size:.75rem}.topic-section{padding-top:5px}.topic-links{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.topic-links a{padding:24px;background:#edf1df;border:1px solid #dae2c9;border-radius:18px}.topic-links a:hover{background:#e0eac2}.topic-links strong{display:block;font-size:1.05rem;line-height:1.4}.topic-links span{display:block;color:var(--muted);line-height:1.7;font-size:1rem;margin-top:8px}.topic-intro h2{font-size:1.6rem;letter-spacing:-.025em}.topic-context{font-size:.875rem;line-height:1.8;color:var(--muted);margin:0 0 35px}.topic-faq{padding-top:0;max-width:900px}.topic-faq p{line-height:1.9;font-size:1.05rem;color:var(--muted)}
 @media(max-width:700px){.topic-links{grid-template-columns:1fr}.topic-links a{padding:21px}.card-copy>p{font-size:1rem}.card-copy .eyebrow{font-size:.75rem}.card-copy .text-link{font-size:.875rem}.filters button{font-size:.875rem}.hero-art{overflow:clip}.card-copy h3{font-size:1.2rem}.topic-intro h1{font-size:2.5rem}}
+
+/* Ensemble artwork: keep the whole cast visible at every viewport. */
+.hero{grid-template-columns:1fr;padding-top:42px;gap:30px;text-align:center}
+.hero-copy{max-width:850px;margin:auto}.hero h1 br{display:none}.hero h1 em:before{content:" "}.hero-description{max-width:680px;margin-left:auto;margin-right:auto}.hero .actions{justify-content:center}
+.hero-art{padding:0;width:100%;max-width:1220px;margin:auto}.hero-art:before{display:none}.hero-art>img{width:100%;height:auto;aspect-ratio:44/27;object-fit:contain;border-radius:28px}.hero-sticker,.tiny-flower{display:none}.gateway-image{object-fit:contain;height:auto}
+@media(max-width:600px){.hero{padding:28px 16px 40px;gap:22px}.hero h1{font-size:2.5rem}.hero-art>img{border-radius:16px}.hero-description{font-size:1rem}.hero h1 br{display:initial}}
+
+/* Trim empty forest margins while keeping every character inside the frame. */
+.hero{padding-top:24px;gap:22px}.hero h1{font-size:clamp(2.2rem,3.2vw,3.2rem);margin-bottom:18px}.hero .eyebrow{margin-bottom:14px}.hero-description{line-height:1.55;margin-bottom:18px}.hero .micro{margin-top:12px}.hero-art>img{aspect-ratio:12/5;object-fit:cover;object-position:50% 50%}
+@media(max-width:600px){.hero h1{font-size:2.2rem}.hero-art>img{aspect-ratio:12/5}.hero-description{line-height:1.5}}
